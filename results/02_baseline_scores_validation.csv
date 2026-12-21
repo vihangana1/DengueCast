@@ -1,0 +1,10 @@
+horizon,model,MAE,RMSE,R2
+1w,Persistence baseline,9.81,15.58,0.38
+1w,Seasonal baseline,19.01,29.15,-1.17
+1w,Linear Regression,9.54,14.69,0.45
+4w,Persistence baseline,37.39,57.58,0.3
+4w,Seasonal baseline,68.77,97.77,-1.03
+4w,Linear Regression,42.22,58.3,0.28
+12w,Persistence baseline,151.96,213.76,-0.41
+12w,Seasonal baseline,190.37,249.36,-0.92
+12w,Linear Regression,149.89,197.78,-0.21
