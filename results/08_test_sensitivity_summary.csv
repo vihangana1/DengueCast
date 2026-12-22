@@ -1,0 +1,49 @@
+horizon,model,scenario,mean_change_pct,median_change_pct,weeks_level_changed_pct
+12w,LSTM,+15%,0.37,0.29,0.23
+12w,LSTM,+30%,0.74,0.59,0.94
+12w,LSTM,-15%,-0.37,-0.3,0.94
+12w,LSTM,-30%,-0.74,-0.59,1.64
+12w,Linear Regression,+15%,20.26,4.7,6.34
+12w,Linear Regression,+30%,40.52,9.4,15.26
+12w,Linear Regression,-15%,-7.04,-4.7,5.63
+12w,Linear Regression,-30%,-13.13,-9.4,12.21
+12w,Random Forest,+15%,0.34,0.14,2.35
+12w,Random Forest,+30%,0.58,0.23,2.35
+12w,Random Forest,-15%,-0.26,-0.05,1.88
+12w,Random Forest,-30%,-0.35,0.21,5.16
+12w,XGBoost,+15%,0.98,0.66,4.46
+12w,XGBoost,+30%,1.57,1.1,7.28
+12w,XGBoost,-15%,-0.27,-0.45,4.23
+12w,XGBoost,-30%,-0.7,-1.04,7.51
+1w,LSTM,+15%,1.65,1.58,2.22
+1w,LSTM,+30%,3.24,3.15,4.0
+1w,LSTM,-15%,-1.69,-1.64,2.44
+1w,LSTM,-30%,-3.42,-3.32,6.67
+1w,Linear Regression,+15%,5.39,4.19,5.56
+1w,Linear Regression,+30%,10.78,8.37,9.56
+1w,Linear Regression,-15%,-5.39,-4.19,5.33
+1w,Linear Regression,-30%,-10.78,-8.37,10.22
+1w,Random Forest,+15%,0.87,0.78,1.33
+1w,Random Forest,+30%,1.23,1.26,2.44
+1w,Random Forest,-15%,-0.6,-0.81,1.78
+1w,Random Forest,-30%,-1.5,-2.02,3.56
+1w,XGBoost,+15%,1.78,1.08,4.0
+1w,XGBoost,+30%,2.53,2.24,7.78
+1w,XGBoost,-15%,-0.96,-1.18,5.11
+1w,XGBoost,-30%,-2.38,-3.42,7.33
+4w,LSTM,+15%,2.89,2.81,4.67
+4w,LSTM,+30%,5.69,5.61,8.0
+4w,LSTM,-15%,-2.95,-2.83,5.33
+4w,LSTM,-30%,-5.92,-5.63,8.44
+4w,Linear Regression,+15%,7.5,5.8,6.44
+4w,Linear Regression,+30%,15.0,11.6,14.67
+4w,Linear Regression,-15%,-7.5,-5.8,8.0
+4w,Linear Regression,-30%,-15.0,-11.6,16.44
+4w,Random Forest,+15%,1.29,0.88,0.89
+4w,Random Forest,+30%,2.25,1.69,2.89
+4w,Random Forest,-15%,-1.2,-0.88,2.44
+4w,Random Forest,-30%,-2.6,-1.89,4.22
+4w,XGBoost,+15%,2.04,1.61,2.44
+4w,XGBoost,+30%,4.12,3.73,4.22
+4w,XGBoost,-15%,-1.9,-1.87,2.67
+4w,XGBoost,-30%,-3.5,-3.68,5.11
