@@ -1,0 +1,4 @@
+,Past cases,Rainfall,Temp + humidity,Season + district
+Linear Regression,41.2,31.6,6.1,21.1
+Random Forest,76.6,14.4,2.6,6.4
+XGBoost,63.6,19.2,4.3,13.0

@@ -1,0 +1,28 @@
+horizon,model,inputs,MAE,RMSE,R2
+1w,Linear Regression,cases only,9.21,14.22,0.48
+1w,Random Forest,cases only,8.81,13.84,0.51
+1w,XGBoost,cases only,8.85,14.15,0.49
+1w,Linear Regression,weather only,24.56,30.89,-1.44
+1w,Random Forest,weather only,14.28,20.68,-0.09
+1w,XGBoost,weather only,14.73,21.36,-0.17
+1w,Linear Regression,combined,9.54,14.69,0.45
+1w,Random Forest,combined,8.66,13.54,0.53
+1w,XGBoost,combined,8.38,13.3,0.55
+4w,Linear Regression,cases only,39.79,54.95,0.36
+4w,Random Forest,cases only,34.53,52.83,0.41
+4w,XGBoost,cases only,35.7,56.11,0.33
+4w,Linear Regression,weather only,93.61,118.59,-1.98
+4w,Random Forest,weather only,52.34,74.34,-0.17
+4w,XGBoost,weather only,57.13,82.12,-0.43
+4w,Linear Regression,combined,42.22,58.3,0.28
+4w,Random Forest,combined,33.28,50.8,0.45
+4w,XGBoost,combined,35.18,55.16,0.35
+12w,Linear Regression,cases only,177.69,217.59,-0.46
+12w,Random Forest,cases only,132.9,201.77,-0.26
+12w,XGBoost,cases only,138.75,241.8,-0.8
+12w,Linear Regression,weather only,251.88,318.71,-2.13
+12w,Random Forest,weather only,148.88,207.67,-0.33
+12w,XGBoost,weather only,147.43,208.51,-0.34
+12w,Linear Regression,combined,149.89,197.78,-0.21
+12w,Random Forest,combined,118.63,178.6,0.02
+12w,XGBoost,combined,120.03,204.46,-0.29
