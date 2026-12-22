@@ -1,0 +1,73 @@
+horizon,model,district,approach,MAE
+1w,Linear Regression,Galle,pooled,11.49
+1w,Linear Regression,Galle,separate,11.78
+1w,Linear Regression,Hambantota,pooled,8.45
+1w,Linear Regression,Hambantota,separate,7.84
+1w,Linear Regression,Matara,pooled,8.69
+1w,Linear Regression,Matara,separate,10.47
+1w,Linear Regression,ALL,pooled,9.54
+1w,Linear Regression,ALL,separate,10.03
+1w,Random Forest,Galle,pooled,10.33
+1w,Random Forest,Galle,separate,10.12
+1w,Random Forest,Hambantota,pooled,7.73
+1w,Random Forest,Hambantota,separate,7.3
+1w,Random Forest,Matara,pooled,7.92
+1w,Random Forest,Matara,separate,7.96
+1w,Random Forest,ALL,pooled,8.66
+1w,Random Forest,ALL,separate,8.46
+1w,XGBoost,Galle,pooled,9.52
+1w,XGBoost,Galle,separate,10.5
+1w,XGBoost,Hambantota,pooled,7.41
+1w,XGBoost,Hambantota,separate,7.06
+1w,XGBoost,Matara,pooled,8.21
+1w,XGBoost,Matara,separate,8.39
+1w,XGBoost,ALL,pooled,8.38
+1w,XGBoost,ALL,separate,8.65
+4w,Linear Regression,Galle,pooled,52.48
+4w,Linear Regression,Galle,separate,47.35
+4w,Linear Regression,Hambantota,pooled,40.0
+4w,Linear Regression,Hambantota,separate,31.15
+4w,Linear Regression,Matara,pooled,34.18
+4w,Linear Regression,Matara,separate,44.9
+4w,Linear Regression,ALL,pooled,42.22
+4w,Linear Regression,ALL,separate,41.13
+4w,Random Forest,Galle,pooled,38.72
+4w,Random Forest,Galle,separate,36.75
+4w,Random Forest,Hambantota,pooled,31.25
+4w,Random Forest,Hambantota,separate,31.57
+4w,Random Forest,Matara,pooled,29.89
+4w,Random Forest,Matara,separate,35.59
+4w,Random Forest,ALL,pooled,33.28
+4w,Random Forest,ALL,separate,34.64
+4w,XGBoost,Galle,pooled,39.02
+4w,XGBoost,Galle,separate,38.35
+4w,XGBoost,Hambantota,pooled,33.89
+4w,XGBoost,Hambantota,separate,29.58
+4w,XGBoost,Matara,pooled,32.64
+4w,XGBoost,Matara,separate,39.99
+4w,XGBoost,ALL,pooled,35.18
+4w,XGBoost,ALL,separate,35.98
+12w,Linear Regression,Galle,pooled,202.21
+12w,Linear Regression,Galle,separate,189.26
+12w,Linear Regression,Hambantota,pooled,120.87
+12w,Linear Regression,Hambantota,separate,104.43
+12w,Linear Regression,Matara,pooled,126.58
+12w,Linear Regression,Matara,separate,144.36
+12w,Linear Regression,ALL,pooled,149.89
+12w,Linear Regression,ALL,separate,146.02
+12w,Random Forest,Galle,pooled,148.19
+12w,Random Forest,Galle,separate,170.48
+12w,Random Forest,Hambantota,pooled,106.44
+12w,Random Forest,Hambantota,separate,109.65
+12w,Random Forest,Matara,pooled,101.27
+12w,Random Forest,Matara,separate,131.19
+12w,Random Forest,ALL,pooled,118.63
+12w,Random Forest,ALL,separate,137.11
+12w,XGBoost,Galle,pooled,162.88
+12w,XGBoost,Galle,separate,198.39
+12w,XGBoost,Hambantota,pooled,100.62
+12w,XGBoost,Hambantota,separate,105.46
+12w,XGBoost,Matara,pooled,96.6
+12w,XGBoost,Matara,separate,120.35
+12w,XGBoost,ALL,pooled,120.03
+12w,XGBoost,ALL,separate,141.4
