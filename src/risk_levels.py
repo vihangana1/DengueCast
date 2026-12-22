@@ -14,7 +14,7 @@ DengueCast - Stage 6: risk levels
      - "High or above" warnings: recall (how many real High/Very High weeks were caught)
        and precision (how many warnings were real)
 
-Run from the DengueCast folder (after train_models.py):
+Run from the DengueCast folder (after train_models.py, and train_lstm.py to include the LSTM):
     python src/risk_levels.py
 """
 from pathlib import Path
@@ -25,7 +25,7 @@ from sklearn.metrics import confusion_matrix
 
 ROOT = Path(__file__).resolve().parents[1]
 LEVELS = ["Low", "Medium", "High", "Very High"]
-MODELS = ["Persistence baseline", "Linear Regression", "Random Forest", "XGBoost"]
+MODELS = ["Persistence baseline", "Linear Regression", "Random Forest", "XGBoost", "LSTM"]
 HORIZONS = ["1w", "4w", "12w"]
 
 
@@ -52,6 +52,11 @@ def main():
     print(th.round(0).to_string(index=False), "\n")
 
     preds = pd.read_csv(ROOT / "results/03_validation_predictions.csv")
+    lstm_file = ROOT / "results/07_lstm_validation_predictions.csv"
+    if lstm_file.exists():                       # add the LSTM once train_lstm.py has been run
+        preds = preds.merge(pd.read_csv(lstm_file), on=["district", "week_start", "horizon"], how="left")
+    else:
+        MODELS.remove("LSTM")
     preds = preds.merge(th, on=["district", "horizon"])
     preds["level_actual"] = to_level(preds["actual"], preds)
 

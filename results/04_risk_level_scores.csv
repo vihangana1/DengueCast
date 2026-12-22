@@ -3,11 +3,14 @@ horizon,model,exact_accuracy,high_recall,high_precision,very_high_caught
 1w,Linear Regression,0.75,0.59,0.68,3/5
 1w,Random Forest,0.76,0.5,0.69,3/5
 1w,XGBoost,0.77,0.45,0.62,3/5
+1w,LSTM,0.72,0.55,0.86,2/5
 4w,Persistence baseline,0.74,0.53,0.53,2/5
 4w,Linear Regression,0.71,0.65,0.48,2/5
 4w,Random Forest,0.76,0.53,0.6,2/5
 4w,XGBoost,0.75,0.59,0.62,2/5
+4w,LSTM,0.75,0.88,0.88,0/5
 12w,Persistence baseline,0.69,0.31,0.33,0/3
 12w,Linear Regression,0.65,0.46,0.6,0/3
 12w,Random Forest,0.69,0.38,0.38,0/3
 12w,XGBoost,0.7,0.23,0.27,0/3
+12w,LSTM,0.68,0.0,0.0,0/3
