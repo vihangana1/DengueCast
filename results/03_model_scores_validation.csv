@@ -1,0 +1,16 @@
+horizon,model,MAE,RMSE,R2
+1w,Persistence baseline,9.81,15.58,0.38
+1w,Seasonal baseline,19.01,29.15,-1.17
+1w,Linear Regression,9.54,14.69,0.45
+1w,Random Forest,8.66,13.54,0.53
+1w,XGBoost,8.38,13.3,0.55
+4w,Persistence baseline,37.39,57.58,0.3
+4w,Seasonal baseline,68.77,97.77,-1.03
+4w,Linear Regression,42.22,58.3,0.28
+4w,Random Forest,33.28,50.8,0.45
+4w,XGBoost,35.18,55.16,0.35
+12w,Persistence baseline,151.96,213.76,-0.41
+12w,Seasonal baseline,190.37,249.36,-0.92
+12w,Linear Regression,149.89,197.78,-0.21
+12w,Random Forest,118.63,178.6,0.02
+12w,XGBoost,120.03,204.46,-0.29
