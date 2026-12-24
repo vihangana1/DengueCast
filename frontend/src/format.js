@@ -30,3 +30,10 @@ export const MODEL_COLOR = {
 }
 
 export const signed = (n, digits = 1) => (n > 0 ? '+' : '') + n.toFixed(digits)
+
+// Add days to a "YYYY-MM-DD" date and return the same format
+export function addDays(iso, days) {
+  const d = new Date(iso + 'T00:00:00Z')
+  d.setUTCDate(d.getUTCDate() + days)
+  return d.toISOString().slice(0, 10)
+}
