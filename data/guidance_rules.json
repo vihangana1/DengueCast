@@ -1,0 +1,31 @@
+{
+  "_about": "DengueCast indicative preparedness guidance. 4 risk levels x 3 horizons = 12 rules. DRAFT: every action must be checked against the Sri Lanka Ministry of Health national dengue guidelines and the WHO Handbook for Clinical Management of Dengue (2012) before use, and the exact source section written in 'source_to_check'. These are planning prompts, not clinical instructions.",
+  "horizon_types": {
+    "12w": {"type": "Strategic", "lead_time": "about 3 months to prepare"},
+    "4w":  {"type": "Tactical", "lead_time": "about 1 month to prepare"},
+    "1w":  {"type": "Operational", "lead_time": "about 1 week to prepare"}
+  },
+  "rules": {
+    "Low": {
+      "12w": {"monitoring": "Continue routine surveillance.", "beds": "Normal bed planning.", "staffing": "Normal leave and roster planning.", "supplies": "Routine stock planning.", "coordination": "No extra coordination needed.", "source_to_check": ""},
+      "4w":  {"monitoring": "Review weekly dengue numbers as usual.", "beds": "No change.", "staffing": "No change.", "supplies": "Routine stock checks.", "coordination": "No extra coordination needed.", "source_to_check": ""},
+      "1w":  {"monitoring": "Routine daily practice.", "beds": "No change.", "staffing": "No change.", "supplies": "No change.", "coordination": "No extra coordination needed.", "source_to_check": ""}
+    },
+    "Medium": {
+      "12w": {"monitoring": "Watch the forecast trend each week.", "beds": "Identify which ward could take extra dengue patients if needed.", "staffing": "Keep leave plans flexible for the coming months.", "supplies": "Review stock levels of IV fluids and dengue test kits.", "coordination": "Share the outlook with the MOH office.", "source_to_check": ""},
+      "4w":  {"monitoring": "Review dengue admissions weekly.", "beds": "Check that the dengue ward / observation space is ready to use.", "staffing": "Review nursing rosters for the next month.", "supplies": "Check IV fluid and test kit stock against recent use.", "coordination": "Keep the MOH office informed.", "source_to_check": ""},
+      "1w":  {"monitoring": "Track dengue admissions daily.", "beds": "Keep observation beds available.", "staffing": "Confirm staff on duty know the dengue care pathway.", "supplies": "Confirm stock is on hand for the week.", "coordination": "Report admissions to the MOH as usual.", "source_to_check": ""}
+    },
+    "High": {
+      "12w": {"monitoring": "Review the forecast with hospital management every week.", "beds": "Plan how to expand dengue bed capacity.", "staffing": "Consider limiting leave during the expected peak; plan refresher training on dengue management.", "supplies": "Plan orders of IV fluids and test kits in advance.", "coordination": "Coordinate with the MOH and nearby hospitals on expected demand.", "source_to_check": ""},
+      "4w":  {"monitoring": "Track dengue admissions and bed occupancy several times a week.", "beds": "Prepare extra beds and an observation area.", "staffing": "Adjust nursing rosters; run a short dengue management refresher.", "supplies": "Increase stock of IV fluids and test kits; check blood bank readiness.", "coordination": "Agree referral arrangements with nearby hospitals.", "source_to_check": ""},
+      "1w":  {"monitoring": "Track bed occupancy daily.", "beds": "Open the prepared extra beds if occupancy rises.", "staffing": "Strengthen triage at the outpatient department.", "supplies": "Check stock levels daily.", "coordination": "Inform the MOH of rising admissions.", "source_to_check": ""}
+    },
+    "Very High": {
+      "12w": {"monitoring": "Set up a weekly dengue preparedness review.", "beds": "Prepare a surge capacity plan.", "staffing": "Plan surge staffing and limit leave during the expected peak.", "supplies": "Secure supplies early for a large outbreak.", "coordination": "Coordinate a regional plan with the MOH and nearby hospitals.", "source_to_check": ""},
+      "4w":  {"monitoring": "Review admissions and occupancy daily.", "beds": "Prepare a surge ward.", "staffing": "Arrange surge rosters and call-in lists.", "supplies": "Pre-position supplies and confirm blood bank capacity.", "coordination": "Activate referral and communication arrangements with the MOH.", "source_to_check": ""},
+      "1w":  {"monitoring": "Monitor occupancy several times a day.", "beds": "Consider activating the surge plan.", "staffing": "Deploy surge staff as needed.", "supplies": "Monitor critical stock continuously.", "coordination": "Notify the MOH and regional authorities immediately.", "source_to_check": ""}
+    }
+  },
+  "disclaimer": "Indicative guidance only. Based on forecast risk levels, not on hospital capacity data, and not validated by health authorities. Final decisions rest with hospital administrators and public health officers."
+}
