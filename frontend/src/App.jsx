@@ -4,7 +4,8 @@ import { api } from './api.js'
 import ReplayPage from './pages/ReplayPage.jsx'
 import ScenarioPage from './pages/ScenarioPage.jsx'
 import LivePage from './pages/LivePage.jsx'
-import ComingSoon from './pages/ComingSoon.jsx'
+import ExplainPage from './pages/ExplainPage.jsx'
+import PerformancePage from './pages/PerformancePage.jsx'
 
 const PAGES = [
   { path: '/replay', label: 'Replay' },
@@ -51,8 +52,8 @@ export default function App() {
             <Route path="/replay" element={<ReplayPage meta={meta} />} />
             <Route path="/scenarios" element={<ScenarioPage meta={meta} />} />
             <Route path="/live" element={<LivePage meta={meta} />} />
-            <Route path="/explain" element={<ComingSoon title="Explanations" />} />
-            <Route path="/performance" element={<ComingSoon title="Performance" />} />
+            <Route path="/explain" element={<ExplainPage meta={meta} />} />
+            <Route path="/performance" element={<PerformancePage meta={meta} />} />
             <Route path="*" element={<Navigate to="/replay" replace />} />
           </Routes>
         )}
