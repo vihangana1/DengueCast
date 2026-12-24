@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { api } from '../api.js'
-import Select from '../components/Select.jsx'
+import WeekControls from '../components/WeekControls.jsx'
 import ForecastCard from '../components/ForecastCard.jsx'
 import GuidanceCard from '../components/GuidanceCard.jsx'
 import SeriesChart from '../components/SeriesChart.jsx'
@@ -49,15 +49,10 @@ export default function ReplayPage({ meta }) {
         </p>
       </div>
 
-      <div className="controls card">
-        <Select label="District" value={district} onChange={setDistrict}
-          options={meta.districts.map((d) => ({ value: d, label: d }))} />
-        <Select label="Forecast for" value={horizon} onChange={setHorizon}
-          options={Object.keys(meta.horizons).map((h) => ({ value: h, label: HORIZON_LABEL[h] }))} />
-        <Select label="Starting from the week of" value={week} onChange={setWeek}
-          options={weeks.map((w) => ({ value: w, label: niceDate(w) }))} />
+      <WeekControls meta={meta} district={district} setDistrict={setDistrict}
+        horizon={horizon} setHorizon={setHorizon} week={week} setWeek={setWeek}>
         {loading && <span className="spinner" aria-label="Loading" />}
-      </div>
+      </WeekControls>
 
       {error && <div className="alert error">{error}</div>}
 
