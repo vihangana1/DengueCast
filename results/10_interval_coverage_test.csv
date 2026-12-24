@@ -1,0 +1,49 @@
+model,horizon,district,coverage_pct,below_pct,above_pct,avg_width
+LSTM,1w,ALL,89.3,8.0,2.7,52.9
+LSTM,1w,Galle,96.7,1.3,2.0,78.4
+LSTM,1w,Hambantota,80.0,16.7,3.3,33.7
+LSTM,1w,Matara,91.3,6.0,2.7,46.7
+LSTM,4w,ALL,90.0,7.3,2.7,229.4
+LSTM,4w,Galle,96.0,0.0,4.0,273.5
+LSTM,4w,Hambantota,84.0,12.0,4.0,127.1
+LSTM,4w,Matara,90.0,10.0,0.0,287.7
+LSTM,12w,ALL,85.0,4.5,10.6,626.4
+LSTM,12w,Galle,68.3,0.0,31.7,502.9
+LSTM,12w,Hambantota,90.8,9.2,0.0,444.2
+LSTM,12w,Matara,95.8,4.2,0.0,932.1
+Linear Regression,1w,ALL,92.2,3.1,4.7,50.8
+Linear Regression,1w,Galle,96.7,0.7,2.7,67.8
+Linear Regression,1w,Hambantota,90.7,5.3,4.0,43.0
+Linear Regression,1w,Matara,89.3,3.3,7.3,41.6
+Linear Regression,4w,ALL,89.1,1.8,9.1,253.2
+Linear Regression,4w,Galle,92.7,0.0,7.3,249.4
+Linear Regression,4w,Hambantota,96.0,3.3,0.7,385.7
+Linear Regression,4w,Matara,78.7,2.0,19.3,124.4
+Linear Regression,12w,ALL,88.5,2.6,8.9,8934.3
+Linear Regression,12w,Galle,94.4,0.0,5.6,790.5
+Linear Regression,12w,Hambantota,86.6,6.3,7.0,25659.9
+Linear Regression,12w,Matara,84.5,1.4,14.1,352.6
+Random Forest,1w,ALL,89.3,3.8,6.9,44.7
+Random Forest,1w,Galle,90.7,0.7,8.7,66.1
+Random Forest,1w,Hambantota,90.0,5.3,4.7,29.7
+Random Forest,1w,Matara,87.3,5.3,7.3,38.4
+Random Forest,4w,ALL,95.6,0.7,3.8,188.0
+Random Forest,4w,Galle,96.7,0.0,3.3,298.8
+Random Forest,4w,Hambantota,97.3,0.7,2.0,125.1
+Random Forest,4w,Matara,92.7,1.3,6.0,140.0
+Random Forest,12w,ALL,91.8,4.5,3.8,584.0
+Random Forest,12w,Galle,92.3,4.2,3.5,933.2
+Random Forest,12w,Hambantota,90.1,6.3,3.5,401.6
+Random Forest,12w,Matara,93.0,2.8,4.2,417.2
+XGBoost,1w,ALL,88.0,4.0,8.0,44.8
+XGBoost,1w,Galle,92.0,1.3,6.7,67.1
+XGBoost,1w,Hambantota,84.7,8.0,7.3,31.7
+XGBoost,1w,Matara,87.3,2.7,10.0,35.6
+XGBoost,4w,ALL,96.2,0.7,3.1,207.6
+XGBoost,4w,Galle,98.0,0.0,2.0,333.9
+XGBoost,4w,Hambantota,95.3,1.3,3.3,142.3
+XGBoost,4w,Matara,95.3,0.7,4.0,146.7
+XGBoost,12w,ALL,91.8,5.6,2.6,639.8
+XGBoost,12w,Galle,94.4,4.2,1.4,948.9
+XGBoost,12w,Hambantota,87.3,8.5,4.2,484.7
+XGBoost,12w,Matara,93.7,4.2,2.1,485.8

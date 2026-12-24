@@ -1,0 +1,37 @@
+horizon,district,model,low_factor,high_factor,n_weeks
+12w,Galle,Linear Regression,0.2,1.497,93
+12w,Galle,Random Forest,0.512,2.191,93
+12w,Galle,XGBoost,0.488,2.087,93
+12w,Galle,LSTM,0.513,2.005,93
+12w,Hambantota,Linear Regression,0.357,91.4,93
+12w,Hambantota,Random Forest,0.481,1.916,93
+12w,Hambantota,XGBoost,0.511,2.275,93
+12w,Hambantota,LSTM,0.69,2.817,93
+12w,Matara,Linear Regression,0.374,1.171,93
+12w,Matara,Random Forest,0.634,1.892,93
+12w,Matara,XGBoost,0.599,1.97,93
+12w,Matara,LSTM,0.581,3.657,93
+1w,Galle,Linear Regression,0.26,1.576,104
+1w,Galle,Random Forest,0.424,1.856,104
+1w,Galle,XGBoost,0.437,1.915,104
+1w,Galle,LSTM,0.382,2.171,104
+1w,Hambantota,Linear Regression,0.381,2.179,104
+1w,Hambantota,Random Forest,0.525,1.986,104
+1w,Hambantota,XGBoost,0.518,2.016,104
+1w,Hambantota,LSTM,0.624,2.306,104
+1w,Matara,Linear Regression,0.38,1.621,104
+1w,Matara,Random Forest,0.544,1.952,104
+1w,Matara,XGBoost,0.5,1.795,104
+1w,Matara,LSTM,0.504,2.145,104
+4w,Galle,Linear Regression,0.299,1.532,101
+4w,Galle,Random Forest,0.464,2.016,101
+4w,Galle,XGBoost,0.463,2.203,101
+4w,Galle,LSTM,0.354,1.758,101
+4w,Hambantota,Linear Regression,0.406,4.544,101
+4w,Hambantota,Random Forest,0.504,1.964,101
+4w,Hambantota,XGBoost,0.493,2.138,101
+4w,Hambantota,LSTM,0.581,2.096,101
+4w,Matara,Linear Regression,0.387,1.301,101
+4w,Matara,Random Forest,0.553,1.789,101
+4w,Matara,XGBoost,0.508,1.798,101
+4w,Matara,LSTM,0.641,3.05,101

@@ -1,0 +1,25 @@
+model,horizon,warning rule,high_recall,high_precision,warnings_given,real_high_weeks
+Linear Regression,12w,forecast only,0.52,0.43,35,29
+Linear Regression,12w,could reach High (upper end),1.0,0.16,181,29
+Linear Regression,1w,forecast only,0.65,0.66,56,57
+Linear Regression,1w,could reach High (upper end),0.93,0.26,202,57
+Linear Regression,4w,forecast only,0.65,0.57,56,49
+Linear Regression,4w,could reach High (upper end),0.98,0.22,219,49
+Random Forest,12w,forecast only,0.38,0.44,25,29
+Random Forest,12w,could reach High (upper end),0.86,0.16,154,29
+Random Forest,1w,forecast only,0.39,0.73,30,57
+Random Forest,1w,could reach High (upper end),0.91,0.28,183,57
+Random Forest,4w,forecast only,0.69,0.77,44,49
+Random Forest,4w,could reach High (upper end),0.94,0.24,190,49
+XGBoost,12w,forecast only,0.38,0.34,32,29
+XGBoost,12w,could reach High (upper end),0.9,0.14,182,29
+XGBoost,1w,forecast only,0.49,0.74,38,57
+XGBoost,1w,could reach High (upper end),0.86,0.28,175,57
+XGBoost,4w,forecast only,0.73,0.73,49,49
+XGBoost,4w,could reach High (upper end),0.96,0.23,204,49
+LSTM,12w,forecast only,0.0,,0,29
+LSTM,12w,could reach High (upper end),0.52,0.05,283,29
+LSTM,1w,forecast only,0.19,0.73,15,57
+LSTM,1w,could reach High (upper end),0.93,0.22,245,57
+LSTM,4w,forecast only,0.47,0.72,32,49
+LSTM,4w,could reach High (upper end),0.96,0.18,264,49
