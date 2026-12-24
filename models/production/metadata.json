@@ -1,0 +1,254 @@
+{
+  "trained_on": "2015-2025 (all available weeks)",
+  "last_data_week": "2025-12-13",
+  "districts": [
+    "Galle",
+    "Hambantota",
+    "Matara"
+  ],
+  "horizons": {
+    "1w": 1,
+    "4w": 4,
+    "12w": 12
+  },
+  "features": [
+    "cases_lag0",
+    "cases_lag1",
+    "cases_lag2",
+    "cases_lag3",
+    "cases_mean_4w",
+    "rain_lag0",
+    "rain_lag1",
+    "rain_lag2",
+    "rain_lag3",
+    "rain_lag4",
+    "rain_lag5",
+    "rain_lag6",
+    "rain_lag7",
+    "rain_lag8",
+    "rainy_days_4w",
+    "max_daily_rain_4w",
+    "temp_mean_4w",
+    "humidity_mean_4w",
+    "season_sin",
+    "season_cos",
+    "is_Galle",
+    "is_Hambantota",
+    "is_Matara"
+  ],
+  "lstm": {
+    "seq_len": 9,
+    "week_vars": [
+      "log_cases",
+      "rain_mm",
+      "rainy_days",
+      "max_daily_rain_mm",
+      "temp_c",
+      "humidity_pct",
+      "gap",
+      "season_sin",
+      "season_cos"
+    ]
+  },
+  "lagged_rain_for_scenarios": [
+    "rain_lag2",
+    "rain_lag3",
+    "rain_lag4",
+    "rain_lag5",
+    "rain_lag6",
+    "rain_lag7",
+    "rain_lag8"
+  ],
+  "primary_model": {
+    "1w": "XGBoost",
+    "4w": "Random Forest",
+    "12w": "Random Forest"
+  },
+  "risk_levels": [
+    "Low",
+    "Medium",
+    "High",
+    "Very High"
+  ],
+  "risk_thresholds": {
+    "1w": {
+      "Galle": {
+        "p50": 26.0,
+        "p75": 79.0,
+        "p90": 146.2000000000001
+      },
+      "Hambantota": {
+        "p50": 16.0,
+        "p75": 36.0,
+        "p90": 58.69999999999999
+      },
+      "Matara": {
+        "p50": 25.0,
+        "p75": 59.0,
+        "p90": 117.0
+      }
+    },
+    "4w": {
+      "Galle": {
+        "p50": 105.0,
+        "p75": 303.0,
+        "p90": 639.6000000000001
+      },
+      "Hambantota": {
+        "p50": 64.0,
+        "p75": 147.0,
+        "p90": 229.0
+      },
+      "Matara": {
+        "p50": 106.0,
+        "p75": 245.0,
+        "p90": 461.79999999999995
+      }
+    },
+    "12w": {
+      "Galle": {
+        "p50": 359.5,
+        "p75": 1010.25,
+        "p90": 1886.6000000000008
+      },
+      "Hambantota": {
+        "p50": 214.0,
+        "p75": 461.0,
+        "p90": 648.0
+      },
+      "Matara": {
+        "p50": 359.0,
+        "p75": 893.0,
+        "p90": 1368.4
+      }
+    }
+  },
+  "test_scores_2023_2025": [
+    {
+      "horizon": "1w",
+      "model": "Persistence baseline",
+      "MAE": 10.83,
+      "RMSE": 15.27,
+      "R2": 0.57
+    },
+    {
+      "horizon": "1w",
+      "model": "Seasonal baseline",
+      "MAE": 23.47,
+      "RMSE": 32.32,
+      "R2": -0.91
+    },
+    {
+      "horizon": "1w",
+      "model": "Linear Regression",
+      "MAE": 9.81,
+      "RMSE": 13.82,
+      "R2": 0.65
+    },
+    {
+      "horizon": "1w",
+      "model": "Random Forest",
+      "MAE": 10.02,
+      "RMSE": 14.82,
+      "R2": 0.6
+    },
+    {
+      "horizon": "1w",
+      "model": "XGBoost",
+      "MAE": 10.05,
+      "RMSE": 14.74,
+      "R2": 0.6
+    },
+    {
+      "horizon": "1w",
+      "model": "LSTM",
+      "MAE": 10.13,
+      "RMSE": 15.29,
+      "R2": 0.57
+    },
+    {
+      "horizon": "4w",
+      "model": "Persistence baseline",
+      "MAE": 40.81,
+      "RMSE": 57.52,
+      "R2": 0.54
+    },
+    {
+      "horizon": "4w",
+      "model": "Seasonal baseline",
+      "MAE": 82.86,
+      "RMSE": 114.74,
+      "R2": -0.81
+    },
+    {
+      "horizon": "4w",
+      "model": "Linear Regression",
+      "MAE": 38.79,
+      "RMSE": 51.49,
+      "R2": 0.64
+    },
+    {
+      "horizon": "4w",
+      "model": "Random Forest",
+      "MAE": 32.74,
+      "RMSE": 50.0,
+      "R2": 0.66
+    },
+    {
+      "horizon": "4w",
+      "model": "XGBoost",
+      "MAE": 33.61,
+      "RMSE": 49.14,
+      "R2": 0.67
+    },
+    {
+      "horizon": "4w",
+      "model": "LSTM",
+      "MAE": 34.41,
+      "RMSE": 49.36,
+      "R2": 0.66
+    },
+    {
+      "horizon": "12w",
+      "model": "Persistence baseline",
+      "MAE": 153.69,
+      "RMSE": 215.97,
+      "R2": 0.16
+    },
+    {
+      "horizon": "12w",
+      "model": "Seasonal baseline",
+      "MAE": 230.18,
+      "RMSE": 314.95,
+      "R2": -0.79
+    },
+    {
+      "horizon": "12w",
+      "model": "Linear Regression",
+      "MAE": 135.24,
+      "RMSE": 174.14,
+      "R2": 0.45
+    },
+    {
+      "horizon": "12w",
+      "model": "Random Forest",
+      "MAE": 114.91,
+      "RMSE": 171.73,
+      "R2": 0.47
+    },
+    {
+      "horizon": "12w",
+      "model": "XGBoost",
+      "MAE": 119.79,
+      "RMSE": 166.86,
+      "R2": 0.5
+    },
+    {
+      "horizon": "12w",
+      "model": "LSTM",
+      "MAE": 158.44,
+      "RMSE": 238.16,
+      "R2": -0.02
+    }
+  ]
+}
