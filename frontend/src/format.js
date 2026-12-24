@@ -30,3 +30,37 @@ export const MODEL_COLOR = {
 }
 
 export const signed = (n, digits = 1) => (n > 0 ? '+' : '') + n.toFixed(digits)
+
+// Add days to a "YYYY-MM-DD" date and return the same format
+export function addDays(iso, days) {
+  const d = new Date(iso + 'T00:00:00Z')
+  d.setUTCDate(d.getUTCDate() + days)
+  return d.toISOString().slice(0, 10)
+}
+
+// Plain-English names for the model inputs (features)
+export function featureLabel(f) {
+  const lagNames = ['this week', 'last week', '2 weeks ago', '3 weeks ago']
+  let m
+  if ((m = f.match(/^cases_lag(\d)$/))) return `Cases ${lagNames[+m[1]]}`
+  if (f === 'cases_mean_4w') return 'Average cases, last 4 weeks'
+  if ((m = f.match(/^rain_lag(\d)$/))) return +m[1] === 0 ? 'Rain this week' : `Rain ${m[1]} week${+m[1] > 1 ? 's' : ''} before`
+  const names = {
+    rainy_days_4w: 'Rainy days, last 4 weeks',
+    max_daily_rain_4w: 'Heaviest day of rain, last 4 weeks',
+    temp_mean_4w: 'Average temperature, last 4 weeks',
+    humidity_mean_4w: 'Average humidity, last 4 weeks',
+    season_sin: 'Time of year (part 1)',
+    season_cos: 'Time of year (part 2)',
+  }
+  if (names[f]) return names[f]
+  if (f.startsWith('is_')) return `District is ${f.slice(3)}`
+  return f
+}
+
+export const GROUP_COLOR = {
+  'Past cases': '#1D2B30',
+  Rainfall: '#0E7C86',
+  'Temp + humidity': '#D99A2B',
+  'Season + district': '#9AAAAE',
+}
