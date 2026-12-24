@@ -20,3 +20,13 @@ export function niceDate(iso, opts = { day: 'numeric', month: 'short', year: 'nu
 }
 
 export const shortMonth = (iso) => niceDate(iso, { month: 'short', year: '2-digit' })
+
+// One colour per model, used on every chart
+export const MODEL_COLOR = {
+  'Linear Regression': '#C2410C',
+  'Random Forest': '#0E7C86',
+  XGBoost: '#2563EB',
+  LSTM: '#7C3AED',
+}
+
+export const signed = (n, digits = 1) => (n > 0 ? '+' : '') + n.toFixed(digits)

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { NavLink, Navigate, Route, Routes } from 'react-router-dom'
 import { api } from './api.js'
 import ReplayPage from './pages/ReplayPage.jsx'
+import ScenarioPage from './pages/ScenarioPage.jsx'
 import ComingSoon from './pages/ComingSoon.jsx'
 
 const PAGES = [
@@ -47,7 +48,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Navigate to="/replay" replace />} />
             <Route path="/replay" element={<ReplayPage meta={meta} />} />
-            <Route path="/scenarios" element={<ComingSoon title="Rainfall scenarios" />} />
+            <Route path="/scenarios" element={<ScenarioPage meta={meta} />} />
             <Route path="/live" element={<ComingSoon title="Live forecast" />} />
             <Route path="/explain" element={<ComingSoon title="Explanations" />} />
             <Route path="/performance" element={<ComingSoon title="Performance" />} />

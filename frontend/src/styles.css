@@ -169,3 +169,29 @@ select:focus, input:focus { outline: 2px solid var(--brand); outline-offset: 1px
 
 .upper-note { margin-top: 12px; display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: var(--muted); }
 .risk-badge.sm { font-size: 0.8rem; padding: 3px 10px; }
+
+/* ---------- scenario page ---------- */
+.slider-field { min-width: 260px; flex: 1; max-width: 380px; }
+.slider-value { color: var(--brand-dark); font-size: 1rem; }
+input[type="range"] { padding: 0; border: none; min-width: 0; width: 100%; accent-color: var(--brand); height: 28px; }
+.slider-scale { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--muted); }
+
+.summary-text { font-size: 1.1rem; line-height: 1.55; margin: 0 0 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+.chip-ok { background: #E2F3E7; color: #1F7A3A; }
+.chip-warn { background: var(--warn-bg); color: var(--warn); }
+
+.model-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 8px; }
+@media (max-width: 1000px) { .model-grid { grid-template-columns: repeat(2, 1fr); } }
+.model-result { border: 1px solid var(--line); border-top: 4px solid; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.model-name { font-weight: 700; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.primary-tag { font-size: 0.7rem; font-weight: 700; background: #DCE7EA; color: var(--brand-dark); padding: 2px 8px; border-radius: 999px; }
+.model-numbers { font-size: 1.15rem; }
+.model-numbers strong { font-size: 1.4rem; }
+.arrow { color: var(--muted); margin: 0 6px; }
+.change-bar { position: relative; height: 10px; background: #EEF3F4; border-radius: 5px; overflow: hidden; }
+.change-bar-mid { position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: #9AAAAE; }
+.change-bar-fill { position: absolute; top: 0; bottom: 0; border-radius: 5px; }
+.change-pct { font-size: 1.5rem; font-weight: 800; }
+.model-levels { display: flex; align-items: center; flex-wrap: wrap; }
